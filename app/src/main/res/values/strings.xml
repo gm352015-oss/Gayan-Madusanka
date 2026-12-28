@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Great Escape</string>
+    <string name="app_title_full">THE GREAT ESCAPE</string>
+    <string name="app_tagline">Escape Distractions. Build Discipline. Take Control.</string>
+    <string name="nav_home">HOME</string>
+    <string name="nav_missions">MISSIONS</string>
+    <string name="nav_nofap">NOFAP</string>
+    <string name="nav_progress">PROGRESS</string>
+    <string name="nav_profile">PROFILE</string>
+    <string name="science_disclaimer">Sexual abstinence does not produce guaranteed biological benefits. Masturbation is generally considered a normal sexual behavior. This tracker is a personal commitment tool, not a medical treatment or diagnostic tool.</string>
+    <string name="philosophy_quote">THE GREAT ESCAPE IS NOT ABOUT BECOMING PERFECT. IT IS ABOUT BECOMING MORE CONSISTENT, ONE DAY AT A TIME.</string>
+    <string name="relapse_recovery_msg">A setback does not erase your progress. Identify the trigger, learn from it, and restart.</string>
+</resources>

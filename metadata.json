@@ -1,0 +1,6 @@
+{
+  "name": "The Great Escape",
+  "description": "A personal self-improvement RPG for building discipline, tracking streaks, and conquering daily habits with evidence-informed guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
